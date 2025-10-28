@@ -1,0 +1,21 @@
+[]
+  {
+    "id": 1,
+    "name": "Demo User",
+    "email": "demo@example.com",
+    "password": "$2b$10$example.hash.here",
+    "joinDate": "2024-01-01",
+    "preferences": {
+      "favoriteGenres": ["Action", "Drama", "Sci-Fi"],
+      "watchHistory": [],
+      "downloads": [],
+      "reminders": [],
+      "continueWatching": []
+    },
+    "subscription": {
+      "plan": "Premium",
+      "expiresAt": "2025-12-31",
+      "features": ["4K Streaming", "Unlimited Downloads", "Live Sports", "Offline Viewing"]
+    }
+  }
+]
